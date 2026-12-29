@@ -1,0 +1,35 @@
+@font-face { font-family: Saira; src: url(saira.woff2); font-weight: 100 900; font-stretch: 50% 125%; font-display: swap; }
+@font-face { font-family: Onest; src: url(onest.woff2); font-weight: 100 900; font-display: swap; }
+:root { --bg: #050506; --panel: #141417; --line: #2c2c31; --text: #f2f2f4; --soft: #a9a9b1; --metal: linear-gradient(115deg, #fbfbfc, #c2c2c8 36%, #f0f0f3 60%, #a6a6ad); color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 Onest, system-ui, sans-serif; }
+a { color: inherit; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 4px; }
+h1, h2 { font-family: Saira, sans-serif; font-stretch: 118%; font-weight: 700; line-height: 1.12; letter-spacing: -.015em; margin: 0; text-wrap: balance; }
+p { margin: 0; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding-top: 22px; padding-bottom: 22px; font-size: 15px; }
+.brand { display: flex; align-items: center; gap: 12px; font: 700 15px Saira; font-stretch: 122%; text-decoration: none; white-space: nowrap; }
+.brand img { width: 32px; display: block; }
+
+.hero { padding-top: 64px; padding-bottom: 40px; }
+.hero h1 { font-size: clamp(38px, 7vw, 76px); max-width: 12em; background: linear-gradient(115deg, #fff, #9d9da5 45%, #fff 70%, #b5b5bc); -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: .08em; }
+.hero p { color: var(--soft); font-size: 20px; max-width: 34em; margin-top: 20px; }
+.shot { display: block; width: 100%; height: auto; border-radius: 20px; border: 1px solid var(--line); box-shadow: 0 30px 90px #ffffff14; }
+.points { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 64px; padding-top: 84px; padding-bottom: 84px; }
+.points h2 { font-size: 23px; margin-bottom: 8px; }
+.points p { color: var(--soft); }
+.google { background: var(--panel); border-radius: 26px; padding: 36px 40px; margin-bottom: 90px; }
+.google h2 { font-size: 26px; margin-bottom: 10px; }
+.google p { color: var(--soft); max-width: 44em; }
+
+.text { max-width: 720px; padding-top: 40px; padding-bottom: 80px; }
+.text h1 { font-size: clamp(32px, 6vw, 46px); }
+.text .date { color: var(--soft); margin: 12px 0 30px; }
+.text h2 { font-size: 22px; margin: 42px 0 10px; }
+.text p + p, .text ul { margin-top: 12px; }
+.text ul { padding-left: 22px; margin-bottom: 0; }
+.text li { margin-bottom: 7px; }
+footer { border-top: 1px solid var(--line); color: var(--soft); font-size: 15px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 28px; padding-top: 26px; padding-bottom: 36px; }
+@media (max-width: 700px) { .hero { padding-top: 28px; } .hero p { font-size: 18px; } .points { grid-template-columns: 1fr; gap: 32px; padding-top: 56px; padding-bottom: 56px; } .google { padding: 28px 24px; margin-bottom: 56px; } .shot { border-radius: 12px; } }
